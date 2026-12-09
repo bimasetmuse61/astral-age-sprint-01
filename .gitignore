@@ -1,0 +1,5 @@
+still-*.png
+*.log
+soundtrack.wav
+transcripts.tar.gz
+__pycache__/
